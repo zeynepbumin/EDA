@@ -1,7 +1,10 @@
 [![Shipping files](https://github.com/neuefische/ds-eda-project-template/actions/workflows/workflow-03.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-eda-project-template/actions/workflows/workflow-03.yml)
-# ds-project-template
+# king-county-housing-eda
 
-Template for creating ds simple projects
+Example project for data cleaning and exploratory data analysis (EDA) on the King County Housing dataset. The project focuses on generating insights and recommendations for a client, William Rodriguez, based on the housing market data.
+
+## Project Description
+In this project, I cleaned and explored the King County Housing dataset to understand trends in home sales. The analysis includes handling missing values, renaming columns for clarity, and creating visualizations to uncover key patterns. The goal is to provide insights and actionable recommendations for William Rodriguez, who is looking to purchase two properties: a country house (best timing & non-renovated) and a city house (fast acquisition & central location).
 
 ## Requirements
 
@@ -10,25 +13,16 @@ Template for creating ds simple projects
 
 ## Setup
 
-One of the first steps when starting any data science project is to create a virtual environment. For this project you have to create this environment from scratch yourself. However, you should be already familiar with the commands you will need to do so. The general workflow consists of... 
+One of the first steps when starting any data science project is to create a virtual environment. For this project you need to create this environment from scratch yourself. The general workflow consists of:
 
-* setting the python version locally to 3.11.3
-* creating a virtual environment using the `venv` module
-* activating your newly created environment 
-* upgrading `pip` (This step is not absolutely necessary, but will save you trouble when installing some packages.)
-* installing the required packages via `pip`
+Setting the Python version locally to 3.11.3
 
-*Note: We do have the `requirements.txt` in the repository but please try to first install packages by yourself.*
+Creating a virtual environment using the venv module
 
-At the end, you want to make sure that people who are interested in your project can create an identical environment on their own computer in order to be able to run your code without running into errors. Therefore you can create a `requirements file` and add it to your repository. You can create such a file by running the following command: 
+Activating your newly created environment
 
-```bash
-pip freeze > requirements.txt
-```
+Upgrading pip (not mandatory, but helps avoid installation issues)
 
-*Note: In rare case such a requirements file created with `pip freeze` might not ensure that another (especially M1 chip) user can install and execute it properly. This can happen if libraries need to be compiled (e.g. SciPy). Then it also depends on environment variables and the actual system libraries.*
+Installing the required packages via pip
 
-
---- 
-## In-Case of Failure
-If you fail to do the setup by yourself, then please revisit the previous repositories where you have done the setup and follow those steps.
+Note: The repository contains a requirements.txt file, but first try to install packages manually before using it.
